@@ -1,2 +1,3 @@
 # final_sem_6
-ATTENDANCE MONITORING SYSTEM USING MACHINE LEARNING
+it monitors attendence using facial recognition using transfer learning from trained weights of YOLO plus custom dataset of classmates
+
