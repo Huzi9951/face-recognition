@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import io
 
 # Load fixed timetable data
-timetable_df = pd.read_csv(r"C:\Users\huzai\OneDrive\Desktop\12feb\timetable.csv")
+timetable_df = pd.read_csv("timetable.csv")
 
 # Count how many times each subject occurs in a week
 weekly_lecture_counts = timetable_df['Subject'].value_counts()

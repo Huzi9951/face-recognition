@@ -6,7 +6,7 @@ from cryptography.fernet import Fernet
 import csv
 
 # Load the encryption key
-with open("C:\\Users\\huzai\\OneDrive\\Desktop\\12feb\\secret.key", 'rb') as key_file:
+with open("secret.key", "rb") as key_file:
     key = key_file.read()
 
 # Initialize the cipher suite with the loaded key
@@ -21,7 +21,7 @@ def decrypt_image(encrypted_image_path):
     img = cv2.imdecode(nparr, cv2.IMREAD_COLOR)
     return img
 
-path = "C:\\tensor\\photos"
+path = "photos"
 images = []
 classNames = []
 

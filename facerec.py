@@ -7,7 +7,7 @@ from datetime import datetime
 from ultralytics import YOLO
 
 # Load YOLOv8 model
-model = YOLO("C:\\Users\\huzai\\OneDrive\\Desktop\\12feb\\yolov8n-face-lindevs.pt")
+model = YOLO("yolov8n-face-lindevs.pt")
 
 # Load known face encodings
 encodeListKnown = np.load("encodings.npy", allow_pickle=True)

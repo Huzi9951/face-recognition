@@ -1,6 +1,7 @@
 import pandas as pd
 from flask import Flask, jsonify, render_template, request, send_file
 import subprocess
+import sys
 import os
 from download import download_csv  # Import function from download.py
 import csv
@@ -35,7 +36,7 @@ def home():
 @app.route('/capture_photo', methods=['GET'])
 def capture_photo():
     try:
-        subprocess.run(["python", "C:\\Users\\huzai\\OneDrive\\Desktop\\12feb\\takephoto.py"], check=True)
+        subprocess.run([sys.executable, "takephoto.py"], check=True)
         return jsonify({"message": "Photo captured successfully!"})
     except subprocess.CalledProcessError as e:
         return jsonify({"error": "Failed to capture photo", "details": str(e)}), 500
